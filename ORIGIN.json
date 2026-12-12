@@ -1,0 +1,14 @@
+{
+  "project": "system/netd",
+  "upstream": "https://github.com/LineageOS/android_system_netd.git",
+  "upstream_commit": "bb0df47d330bed1f1bfa59ffa54834da4c87b043",
+  "preview2_source_tree": "f6ed2fef743dcb14bc796d4e7f20c0a63588b8c8",
+  "patch_sha256": "35f0eca63d2a39b0174ac6703356aeaec06ced4f125dfe175bf53c6248ea893a",
+  "source_bundle_series": [
+    "patches/checkout/system__netd.patch"
+  ],
+  "prepared_import_commits": [
+    "a054db3ac27a0e2bdf7daef1ecaf69ff607b4977"
+  ],
+  "patch_attribution": "AOSP, LineageOS, and the SM-T560 Preview 2 port contributors"
+}
